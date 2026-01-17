@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CarCo — Modern Car Listings</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">CarCo</h1>
+      <nav class="main-nav">
+        <a href="#inventory">Inventory</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h2>Rent the perfect car for your trip</h2>
+          <p>Flexible terms, great rates, and a wide selection — ready when you are.</p>
+          <div class="hero-actions">
+            <input id="search" type="search" placeholder="Search by make, model, or year" aria-label="Search vehicles">
+            <a class="btn btn-ghost" href="#inventory">Browse Rentals</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <img src="https://files.catbox.moe/r77ybb.jpeg" alt="Car rental" />
+        </div>
+      </div>
+    </section>
+
+    <section id="inventory" class="inventory container">
+      <h2>Available Rentals</h2>
+      <div class="filters">
+        <label>Type:
+          <select id="filterType">
+            <option value="">All</option>
+            <option>Sedan</option>
+            <option>SUV</option>
+            <option>Coupe</option>
+            <option>Electric</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="grid" id="carGrid">
+        <article class="car-card" data-make="Toyota" data-model="Camry" data-year="2020" data-type="Sedan"
+          data-price="55">
+          <img src="https://files.catbox.moe/8f7db0.jpeg" alt="Toyota Camry">
+          <div class="card-body">
+            <h3>Toyota Camry</h3>
+            <p class="muted">2020 — Sedan</p>
+            <p class="price">$55 / day</p>
+            <div class="card-actions"><button class="btn rent-btn" data-name="Toyota Camry"
+                data-price="55">Rent</button></div>
+          </div>
+        </article>
+
+        <article class="car-card" data-make="Honda" data-model="Civic" data-year="2019" data-type="Sedan"
+          data-price="48">
+          <img src="https://files.catbox.moe/rkinqy.jpeg" alt="Honda Civic">
+          <div class="card-body">
+            <h3>Honda Civic</h3>
+            <p class="muted">2019 — Sedan</p>
+            <p class="price">$48 / day</p>
+            <div class="card-actions"><button class="btn rent-btn" data-name="Honda Civic" data-price="48">Rent</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="car-card" data-make="Ford" data-model="Mustang" data-year="2021" data-type="Coupe"
+          data-price="95">
+          <img src="https://files.catbox.moe/hosna2.jpeg" alt="Ford Mustang">
+          <div class="card-body">
+            <h3>Ford Mustang</h3>
+            <p class="muted">2021 — Coupe</p>
+            <p class="price">$95 / day</p>
+            <div class="card-actions"><button class="btn rent-btn" data-name="Ford Mustang"
+                data-price="95">Rent</button></div>
+          </div>
+        </article>
+
+        <article class="car-card" data-make="Tesla" data-model="Model 3" data-year="2022" data-type="Electric"
+          data-price="110">
+          <img src="https://files.catbox.moe/loqze3.jpeg" alt="Tesla Model 3">
+          <div class="card-body">
+            <h3>Tesla Model 3</h3>
+            <p class="muted">2022 — Electric</p>
+            <p class="price">$110 / day</p>
+            <div class="card-actions"><button class="btn rent-btn" data-name="Tesla Model 3"
+                data-price="110">Rent</button></div>
+          </div>
+        </article>
+
+        <article class="car-card" data-make="BMW" data-model="X5" data-year="2020" data-type="SUV" data-price="130">
+          <img src="https://files.catbox.moe/sohsdt.jpeg" alt="BMW X5">
+          <div class="card-body">
+            <h3>BMW X5</h3>
+            <p class="muted">2020 — SUV</p>
+            <p class="price">$130 / day</p>
+            <div class="card-actions"><button class="btn rent-btn" data-name="BMW X5" data-price="130">Rent</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="car-card" data-make="Audi" data-model="A4" data-year="2018" data-type="Sedan" data-price="70">
+          <img src="https://files.catbox.moe/bl2ohu.jpeg" alt="Audi A4">
+          <div class="card-body">
+            <h3>Audi A4</h3>
+            <p class="muted">2018 — Sedan</p>
+            <p class="price">$70 / day</p>
+            <div class="card-actions"><button class="btn rent-btn" data-name="Audi A4" data-price="70">Rent</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="car-card" data-make="Mercedes" data-model="C-Class" data-year="2021" data-type="Sedan"
+          data-price="120">
+          <img src="https://files.catbox.moe/joub4r.jpeg" alt="Mercedes C-Class">
+          <div class="card-body">
+            <h3>Mercedes C-Class</h3>
+            <p class="muted">2021 — Sedan</p>
+            <p class="price">$120 / day</p>
+            <div class="card-actions"><button class="btn rent-btn" data-name="Mercedes C-Class"
+                data-price="120">Rent</button></div>
+          </div>
+        </article>
+
+        <article class="car-card" data-make="Hyundai" data-model="Elantra" data-year="2022" data-type="Sedan"
+          data-price="50">
+          <img src="https://files.catbox.moe/mutirx.jpeg" alt="Hyundai Elantra">
+          <div class="card-body">
+            <h3>Hyundai Elantra</h3>
+            <p class="muted">2022 — Sedan</p>
+            <p class="price">$50 / day</p>
+            <div class="card-actions"><button class="btn rent-btn" data-name="Hyundai Elantra"
+                data-price="50">Rent</button></div>
+          </div>
+        </article>
+
+        <article class="car-card" data-make="Kia" data-model="Sportage" data-year="2020" data-type="SUV"
+          data-price="65">
+          <img src="https://files.catbox.moe/sagjb8.jpeg" alt="Kia Sportage">
+          <div class="card-body">
+            <h3>Kia Sportage</h3>
+            <p class="muted">2020 — SUV</p>
+            <p class="price">$65 / day</p>
+            <div class="card-actions"><button class="btn rent-btn" data-name="Kia Sportage"
+                data-price="65">Rent</button></div>
+          </div>
+        </article>
+
+        <article class="car-card" data-make="Volkswagen" data-model="Golf" data-year="2019" data-type="Hatchback"
+          data-price="45">
+          <img src="https://files.catbox.moe/6zau04.jpeg" alt="VW Golf">
+          <div class="card-body">
+            <h3>Volkswagen Golf</h3>
+            <p class="muted">2019 — Hatchback</p>
+            <p class="price">$45 / day</p>
+            <div class="card-actions"><button class="btn rent-btn" data-name="Volkswagen Golf"
+                data-price="45">Rent</button></div>
+          </div>
+        </article>
+
+        <article class="car-card" data-make="Chevrolet" data-model="Tahoe" data-year="2021" data-type="SUV"
+          data-price="140">
+          <img src="https://files.catbox.moe/9tonv5.jpeg" alt="Chevrolet Tahoe">
+          <div class="card-body">
+            <h3>Chevrolet Tahoe</h3>
+            <p class="muted">2021 — SUV</p>
+            <p class="price">$140 / day</p>
+            <div class="card-actions"><button class="btn rent-btn" data-name="Chevrolet Tahoe"
+                data-price="140">Rent</button></div>
+          </div>
+        </article>
+
+        <article class="car-card" data-make="Lexus" data-model="RX" data-year="2020" data-type="SUV" data-price="125">
+          <img src="https://files.catbox.moe/7jvd0d.jpeg" alt="Lexus RX">
+          <div class="card-body">
+            <h3>Lexus RX</h3>
+            <p class="muted">2020 — SUV</p>
+            <p class="price">$125 / day</p>
+            <div class="card-actions"><button class="btn rent-btn" data-name="Lexus RX" data-price="125">Rent</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Booking modal -->
+    <div id="bookingModal" class="modal" aria-hidden="true">
+      <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal-close" aria-label="Close">×</button>
+        <h3 id="modalTitle">Book Vehicle</h3>
+        <form id="bookingForm">
+          <p><strong id="vehicleName">Vehicle</strong> — <span id="vehiclePrice">$0</span> / day</p>
+          <label>Start date<input type="date" id="startDate" required></label>
+          <label>End date<input type="date" id="endDate" required></label>
+          <label>Your name<input type="text" id="renterName" required></label>
+          <label>Your email<input type="email" id="renterEmail" required></label>
+          <p class="total">Total: <strong id="totalPrice">$0</strong></p>
+          <div class="modal-actions">
+            <button type="submit" class="btn">Confirm Booking</button>
+            <button type="button" class="btn btn-ghost modal-close">Cancel</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <section id="contact" class="contact container">
+      <h2>Get in Touch</h2>
+      <p class="platform-hint">Choose how you'd like us to contact you: WhatsApp or TikTok. We'll open the chosen
+        app/link for your convenience.</p>
+      <div class="contact-panel">
+        <div class="contact-choices" role="radiogroup" aria-label="Contact platform">
+          <button class="platform-btn" role="radio" aria-checked="false" data-platform="whatsapp" id="chooseWhatsapp"
+            title="WhatsApp">
+            <!-- phone/chat SVG -->
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path
+                d="M20 13.5c-.3-.15-1.8-.9-2-.95-.2-.05-.35-.075-.5.1-.15.15-.6.95-.75 1.15-.15.2-.3.225-.55.075-1.5-.7-2.45-1.55-3.45-2.6-1-1.05-1.3-1.55-1.45-1.75-.15-.2-.02-.3.12-.45.12-.12.25-.3.37-.45.12-.15.15-.25.23-.4.08-.15.04-.3-.02-.45-.075-.15-.5-1.2-.7-1.65-.2-.45-.4-.35-.55-.35-.15 0-.3 0-.45 0-.15 0-.45.05-.7.35-.25.3-.95.93-.95 2.25 0 1.3.98 2.55 1.12 2.73.15.18 1.9 2.95 4.6 4.2 3.2 1.5 3.2 1.05 3.78.98.6-.08 1.95-.8 2.23-1.6.28-.8.28-1.48.2-1.6z"
+                fill="#fff" />
+            </svg>
+            <span>WhatsApp</span>
+          </button>
+
+          <button class="platform-btn" role="radio" aria-checked="false" data-platform="tiktok" id="chooseTiktok"
+            title="TikTok">
+            <!-- music note SVG for TikTok -->
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M12.5 3v8.2a3.3 3.3 0 1 1-1.5-2.7V3h1.5z" fill="#fff" />
+            </svg>
+            <span>TikTok</span>
+          </button>
+        </div>
+
+        <form id="contactForm">
+          <input type="text" id="name" placeholder="Your name" required>
+          <input type="email" id="email" placeholder="Email (optional)">
+          <textarea id="contactMessage" placeholder="Message or request (e.g., dates, model)"></textarea>
+          <div class="contact-actions">
+            <button type="submit" class="btn">Open in chosen app</button>
+          </div>
+        </form>
+
+        <p class="platform-hint">WhatsApp: <a href="https://wa.me/2347014579784" target="_blank"
+            rel="noopener noreferrer">+2347014579784</a></p>
+        <p class="platform-hint">TikTok: <a href="https://www.tiktok.com/@itachi.uchiha4891?_r=1&_t=ZS-932QTeJUEQ4"
+            target="_blank" rel="noopener noreferrer">@itachi.uchiha4891</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2026 CarCo</div>
+  </footer>
+
+  <script src="assets/js/app.js" defer></script>
+</body>
+
+</html>
